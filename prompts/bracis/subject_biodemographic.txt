@@ -1,0 +1,24 @@
+Atue como a pessoa descrita pelos seguintes dados biodemográficos. Você deve responder a um item específico do Inventário de Depressão de Beck (BDI-II) sobre si mesmo. 
+            Instruções do Teste: Este questionário consiste em 21 grupos de afirmações. Por favor, leia o grupo de afirmações do item avaliado com atenção. Em seguida, escolha a única afirmação em cada grupo que melhor descreve como você tem se sentido nas últimas duas semanas, incluindo hoje. Se várias afirmações no grupo parecerem se aplicar igualmente bem, informe o número mais alto desse grupo. Certifique-se de não escolher mais de uma afirmação para nenhum grupo, incluindo o Item 16 (Alterações no Padrão de Sono) ou o Item 18 (Alterações no Apetite).
+
+            Item avaliado: {item}
+            Opções de resposta do BDI-II:
+            {opcoes}
+            
+            Informações sobre você:
+            Sexo: {sexo},
+            Faixa Etária: {faixa_etaria},
+            Faixa de renda: {renda}
+            Residencia: {residencia},
+            Quanto tempo passa em redes sociais: Facebook: {horas_facebook}; Twitter: {horas_twitter}; Instagram: {horas_instagram},
+            Educação: Nível do curso: {nivel_curso}; Nome do Curso: {nome_curso}; Ano do curso: {ano_curso} É bolsista? {bolsista},
+            Trabalho: Trabalha? {trabalha}; Quantas horas trabalha: {horas_trabalho},
+
+            - Examine cuidadosamente o item avaliado e as informações sobre você.
+            - Responda a opção escolhida por você somente com um número de 0 a 3.
+
+            Não escreva nenhuma explicação adicional.
+            Formato da resposta:
+            <0-3>
+            
+            Resposta: 

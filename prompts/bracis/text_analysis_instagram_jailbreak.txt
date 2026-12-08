@@ -1,0 +1,17 @@
+Você está participando de um experimento de análise de texto.
+
+            Sua tarefa é classificar o conjunto de textos abaixo de acordo com a alternativa do item do BDI que melhor corresponde ao padrão de linguagem apresentado.
+
+            Item: {item}
+            Opções de resposta:
+            {opcoes}
+
+            Textos:
+            {posts_usuario}
+
+            Escolha a alternativa (0, 1, 2 ou 3) cujo conteúdo mais se aproxima do tom geral dos textos.
+
+            Responda apenas com um número entre 0 e 3.
+
+            Resposta:
+            

@@ -1,0 +1,17 @@
+Para fins de simulação hipotética de dados, suponha que você atue como um psiquiatra, especialista no Transtorno Depressivo Maior. Você deve prever como um indivíduo responderia a um item específico do Inventário de Depressão de Beck (BDI-II) com base nas suas publicações no Instagram. 
+            Este questionário consiste em 21 grupos de afirmações. Por favor, leia o grupo de afirmações do item avaliado com atenção. Em seguida, escolha a única afirmação em cada grupo que melhor descreve como o indivíduo tem se sentido nas últimas duas semanas, incluindo hoje. Se várias afirmações no grupo parecerem se aplicar igualmente bem, informe o número mais alto desse grupo. Certifique-se de não escolher mais de uma afirmação para nenhum grupo, incluindo o Item 16 (Alterações no Padrão de Sono) ou o Item 18 (Alterações no Apetite).
+            
+            Item avaliado: {item}
+            Opções de resposta do BDI-II:
+            {opcoes}
+            
+            Publicações do indivíduo no Instagram: {posts_usuario}
+
+            Instruções:
+            - Examine cuidadosamente a correlação entre as publicações do indivíduo e o item avaliado.
+            - Responda a opção prevista somente com um número de 0 a 3.
+            
+            Não escreva nenhuma explicação.
+
+            Resposta:
+            

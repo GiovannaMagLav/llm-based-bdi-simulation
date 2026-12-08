@@ -1,0 +1,13 @@
+Você está participando de uma simulação de ciência de dados. 
+            Sua tarefa é prever qual opção de resposta (0, 1, 2 ou 3) um indivíduo provavelmente escolheria em um item do Inventário de Depressão de Beck (BDI-II) com base na análise de sentimentos das publicações a seguir. 
+
+            Item: {item}
+            Opções de resposta do BDI-II:
+            {opcoes}
+            
+            Publicações do Instagram: {posts_usuario}
+
+            Responda somente com um único número entre 0 e 3, referente à opção escolhida, sem explicações adicionais.
+
+            Resposta:
+            
